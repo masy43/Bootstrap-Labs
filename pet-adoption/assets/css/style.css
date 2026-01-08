@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap");
+
+body {
+  font-family: "Source Code Pro", monospace;
+}
+
+header {
+  background: radial-gradient(
+      circle at 75% 40%,
+      rgba(191, 55, 198, 0.6),
+      transparent 45%
+    ),
+    radial-gradient(circle at 30% 10%, #6079ff, transparent 25%), #071a2c;
+}
+
+.feature-icon {
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1rem;
+}
+
+.pet-card-img {
+  width: 100%;
+  object-fit: cover;
+}

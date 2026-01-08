@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+body {
+  font-family: "Open Sans", sans-serif;
+}
+
+.tracking {
+  letter-spacing: 3px;
+}
+
+.fp-hero {
+  background: linear-gradient(to right, #616162, #2d2c2d);
+  min-height: 70vh;
+}
+
+#position::after {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 3px;
+  background-color: #ff7a00;
+  margin-top: 0.9rem;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link.active:focus,
+.navbar .nav-link.active:hover {
+  color: #ff8001;
+}
+
+.fp-article-card {
+  transition: transform 0.2s ease;
+  height: 450px;
+}
+
+.fp-article-card:hover {
+  transform: translateY(-2px);
+}
+
+.fp-article-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.fp-category-badge {
+  top: 42%;
+}
+
+.fp-section-title {
+  position: relative;
+}
+
+.fp-section-title::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 4px;
+  background-color: #ff9900;
+  border-radius: 2px;
+}
+
+.fp-btn-gradient {
+  background: linear-gradient(90deg, #ff9b00, #ff8001);
+  border: none;
+}
+
+.fp-btn-gradient:hover {
+  background: linear-gradient(90deg, #ff8800, #ff6b00);
+}
+
+.fp-accent {
+  color: #ff7a00;
+}
+
+.fp-footer {
+  background-color: #1a1a1a;
+}
+
+.fp-footer-link {
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+.fp-footer-link:hover {
+  color: #ffffff;
+}
+
+.fp-footer-card {
+  background-color: #2d2d2d;
+}
+
+.fp-footer-icon {
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+.fp-footer-icon:hover {
+  color: #ffffff;
+}
+
+.fp-footer-bottom a {
+  color: #ff7a00;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.fp-footer-bottom a:hover {
+  text-decoration: underline;
+}
